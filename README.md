@@ -6,7 +6,7 @@ I'm a passionate and dedicated Computer Science student with a strong foundation
 
 ### Current Role
 
-- 🎓 3rd Year CS Student
+- 🎓 First Year MCA Student
 
 ### Technical Skills
 
