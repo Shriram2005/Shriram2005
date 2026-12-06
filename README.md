@@ -40,11 +40,11 @@ I'm a final-year MCA student and software developer based in Nashik, India, with
 | Project | What I built | Technologies |
 | :--- | :--- | :--- |
 | [**Zervista App**](https://github.com/Shriram2005/Zervista-App) | Salon and parlour management mobile app covering customer and staff management, inventory tracking and business analytics. | Flutter, Dart, Firebase, Google Cloud |
-| **Stepo** | Android school management application used by 150+ students, built with a native mobile architecture and backend integration. | Kotlin, Jetpack Compose, MVVM, Retrofit, MySQL, Firebase |
+| [**Stepo**](https://play.google.com/store/apps/details?id=com.shriram.stepo) | Android school management application used by 150+ students, built with a native mobile architecture and backend integration. | Kotlin, Jetpack Compose, MVVM, Retrofit, MySQL, Firebase |
 | [**GTA Maharashtra Mods**](https://gta-maharashtra-mods.vercel.app) · [Source](https://github.com/Shriram2005/GTA-Maharashtra-Mods) | E-commerce platform for gaming mods with a responsive storefront, inventory management, checkout, payment integration and an admin dashboard with role-based access. | React, Node.js, Firebase, Razorpay |
 | [**MyDhruva Mentors**](https://mydhruvamentors.com) | Responsive academic mentorship and counselling website presenting student-focused guidance programs, outcomes and contact options. | Responsive web development |
-| **HappenGrid** | Event discovery and ticket-booking platform with attendee registration, online payments, organizer dashboards, payout management and administrative oversight. | Django, Python, PostgreSQL, Razorpay, AWS |
-| **House of Deepak** | Client e-commerce platform with product browsing, inventory management, checkout, payments and an admin dashboard. | React, Node.js, Firebase, Razorpay |
+| [**HappenGrid**](https://happengrid.com) | Event discovery and ticket-booking platform with attendee registration, online payments, organizer dashboards, payout management and administrative oversight. | Django, Python, PostgreSQL, Razorpay, AWS |
+| [**House of Deepak**](https://houseofdeepak.in) | Client e-commerce platform with product browsing, inventory management, checkout, payments and an admin dashboard. | React, Node.js, Firebase, Razorpay |
 | **Smart Assistant for Visually Impaired People** | Raspberry Pi-based assistive system that captures printed text, recognizes it through OCR and converts it into spoken audio to improve accessibility. | Python, Raspberry Pi 4B, Tesseract OCR, GCP, AWS |
 | **Attendix** | Android employee attendance and leave management app with employee and admin functionality, profile management and REST API integration. | Kotlin, XML, Node.js, Express.js, PostgreSQL |
 | [**QR & Barcode Scanner**](https://github.com/Shriram2005/QR-Barcode-Scanner-App) | Native Android scanner powered by Google's ML Kit barcode scanning API. | Kotlin, Jetpack Compose, ML Kit |
